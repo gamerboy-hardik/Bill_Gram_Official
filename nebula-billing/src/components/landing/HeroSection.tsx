@@ -626,9 +626,8 @@ export const HeroSection = () => {
               transition={{ duration: 0.5, delay: 0.1 }}
               className="font-display font-extrabold text-4xl sm:text-5xl md:text-6xl leading-tight"
             >
-              All-in-One{" "}
-              <span className="gradient-text">Billing & Business</span>{" "}
-              Management Software
+              The Best <span className="gradient-text">Billing Software</span>{" "}
+              in India
             </motion.h1>
 
             <motion.p
@@ -637,9 +636,9 @@ export const HeroSection = () => {
               transition={{ duration: 0.5, delay: 0.2 }}
               className="mt-6 text-lg md:text-xl text-text-secondary max-w-xl font-body"
             >
-              Manage inventory, generate GST-compliant invoices, track
+              The #1 GST Billing app. Manage inventory, generate GST-compliant invoices, track
               analytics, and run your wholesale business — all from one powerful
-              desktop app.
+              desktop software.
             </motion.p>
 
             <motion.div
